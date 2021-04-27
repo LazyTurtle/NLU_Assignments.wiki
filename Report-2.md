@@ -41,16 +41,24 @@ This function return the list of valid entity type of a specific doc. Used to ca
 It takes the noun chunks from the spacy doc object, and for each chunk extract the list of entity type. Then it returns a list of all the list found.
 
 ### extend_noun_compound
+This function returns a list of tuples with corrected noun dependency composition, used to complete the third task.
 
+**Input**: list[Docs]
 
-**Input**: 
+**Output**: list[list[(string,string)]], a list of list of tuple defined as (token text, corrected iob tag)
 
-**Output**: 
-
-
+For each doc object, created a dicttionary to store the tag for each token and initializes it with 'O'. Then takes each entity present in the doc, and starting from the first element of each entity it expand its tag for all its token storing them into the dictionary. Then return a list created from the dictionary, in the correct order.
 
 ## Support Functions:
 
-### NAME
+### build_simple_data_list
+Builds a simple list[list[tuple]] from the conll and spacy dataset made by [extract_data](#extract_data) with just text and a single tag.
+
+### build_tuple_data_list
+Undo the grouping by sentence of the dataset from [extract_data](#extract_data), preserving the tuples.
+
+### build_sentence_string
+Creates a string from a list of tuples of conll dataset. Used to feed spacy.
+
 
 
