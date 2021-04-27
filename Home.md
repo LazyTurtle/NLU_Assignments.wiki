@@ -1,1 +1,1 @@
-The reports for this assignments, describing the code and its main functions can be saw on the pages [Report 1](https://github.com/LazyTurtle/NLU_Assignments/wiki/Report-1) and Report 2.
+The reports for this assignments, describing the code and its main functions can be saw on the pages [Report 1](https://github.com/LazyTurtle/NLU_Assignments/wiki/Report-1) and [Report 2](https://github.com/LazyTurtle/NLU_Assignments/wiki/Report-1).
